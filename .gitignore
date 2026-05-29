@@ -2,3 +2,5 @@ etl.ipynb
 .venv
 .venv/
 .venv/*
+img.jpg
+*.jpg
